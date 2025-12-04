@@ -31,8 +31,12 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 |![](images/icon_play.png)| Öffnet ein Popup-Menü zum Abspielen deer Aufname. Entweder direkt auf dem VDR oder lokal auf dem Gerät (streamdev-Plugin notwendig).|
 |![](images/icon_trash.png)| Löscht die Aufnahme.| 
 
+<br>
+
 ### Die Checkbox:
-Zum Löschen mehrere Aufnahmen in einem Rutsch. (s. Sonderseite *Liste* unten)
+Zum Löschen oder verschieben mehrere Aufnahmen in einem Rutsch. (s. *Ausgewählte Aufnahmen* unten)
+
+<br>
 
 ## Baumansicht
 Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ordnern und Videodateien. 
@@ -45,6 +49,11 @@ Die Baumansicht zeigt die Aufnahmen so wie der VDR in einer Baumstruktur mit Ord
 
 Die Sortierung in der Baumansicht wirkt sich nur auf die Videodateien aus. Die Verzeichnisse werden immer alphabetisch und aufsteigend sortiert.
 
+|Icon|Beschreibung|
+| --- | :-- |
+|![](images/icon_list_check.png)| Wählt alle Aufnahmen "unterhalb" des Zweiges aus oder ab.|
+
+<br>
 
 ## Listenansicht
 Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an. Sie ist besonders geeignet, um die neuesten Aufnahmen an erster Stelle zu zeigen oder nach Aufnahmen zu suchen.
@@ -60,7 +69,7 @@ Die Fußzeile besteht aus drei Seiten, die mit einem Wischen nach links bzw. rec
 
 Die erste Seite dient zur Sortierung nach Aufnahmedatum oder alphabetisch nach dem Titel. 
 
-Auf der zweiten Seite kann die Suche mit einem Textfilter eingeschränkt werden. 
+Auf der zweiten Seite kann die Suche mit einem Textfilter eingeschränkt werden. Es sind auch *Regular Expressions* erlaubt.
 
 ![](images/aufnahmen_footer2.jpg)
 
@@ -72,9 +81,11 @@ Für die Berücksichtigung der Schreibweise (groß/klein) aktiviert man das Käs
 
 **Hinweis:** Alle hier getätigten Textfilterungen und Markierungen wirken sich auf beide Ansichten (Baum/Liste) aus. 
 
-## Sonderseite *Liste*
-Wählt man eine oder mehrere Aufnahmen über das Kontrollkästchen aus, wird im Fußbereich **Liste** anklickbar. Darüber lassen sich mehrere Aufnahmen in einem Rutsch löschen.
+<br>
+
+## Ausgewählte Aufnahmen
+Wählt man eine oder mehrere Aufnahmen über das Kontrollkästchen aus, wird im Fußbereich **Liste** anklickbar. Darüber lassen sich mehrere Aufnahmen in einem Rutsch löschen oder in ein neues Verzeichnis verschieben.
 
 ![](images/aufnahmen-delete.jpg)
 
-Entfernt man das Häkchen, wird auch die dazugehörige Aufnahme aus der Liste entfernt. Nur die sichtbaren Dateien werden letztendlich gelöscht.
+Entfernt man das Häkchen, wird auch die dazugehörige Aufnahme aus der Liste entfernt. 
