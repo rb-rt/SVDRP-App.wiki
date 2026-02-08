@@ -34,7 +34,7 @@ Für beide Ansichten gelten die gleichen Smbole und Farben für die einzelnen Au
 <br>
 
 ### Die Checkbox:
-Zum Löschen oder verschieben mehrere Aufnahmen in einem Rutsch. (s. *Ausgewählte Aufnahmen* unten)
+Zum Löschen oder Verschieben mehrere Aufnahmen in einem Rutsch. (s. [Ausgewählte Aufnahmen](#selected) unten)
 
 <br>
 
@@ -62,6 +62,7 @@ Die Listenansicht zeigt alle Videodateien in einer einzigen Liste an. Sie ist be
 
 1. Ein Klick auf die Datumszeile wechselt zwischen zwei verschiedenen Gruppierungen. Zum einen werden die Aufnahmen nach Monaten organisiert, zum anderen erfolgt eine jährliche Einordnung.
 2. Ein Tippen auf den Dateinamen öffnet die Detailansicht der Aufnahme.
+3. Sucht nach doppelten Aufnahmen. Auswahlkriterium ist der Dateiname ohne die Sonderzeichen "%" oder "@". Alle gefundenen Aufnahmen werden in einer neuen Seite, ähnlich wie unter [Ausgewählte Aufnahmen](#selected) beschrieben, angezeigt. Zusätzlich erscheint noch eine Checkbox (**Geschnitten**), mit der die Suche weiter eingeschränkt werden kann. Es werden dann nur noch Aufnahmen gesucht, die sowohl in ungeschnittener als auch geschnittener Form vorliegen.
 
 
 ## Fußzeile
@@ -69,7 +70,7 @@ Die Fußzeile besteht aus drei Seiten, die mit einem Wischen nach links bzw. rec
 
 Die erste Seite dient zur Sortierung nach Aufnahmedatum oder alphabetisch nach dem Titel. 
 
-Auf der zweiten Seite kann die Suche mit einem Textfilter eingeschränkt werden. Es sind auch *Regular Expressions* erlaubt.
+Auf der zweiten Seite kann die Suche mit einem Textfilter eingeschränkt werden. 
 
 ![](images/aufnahmen_footer2.jpg)
 
@@ -83,7 +84,7 @@ Für die Berücksichtigung der Schreibweise (groß/klein) aktiviert man das Käs
 
 <br>
 
-## Ausgewählte Aufnahmen
+## Ausgewählte Aufnahmen <a name="selected"></a>
 Wählt man eine oder mehrere Aufnahmen über das Kontrollkästchen aus, wird im Fußbereich **Liste** anklickbar. Darüber lassen sich mehrere Aufnahmen in einem Rutsch löschen oder in ein neues Verzeichnis verschieben.
 
 ![](images/aufnahmen-delete.jpg)
